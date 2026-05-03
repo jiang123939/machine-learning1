@@ -1,0 +1,12 @@
+# 敏感配置文件（这些文件不会被上传到 GitHub）
+.env
+*.key
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
